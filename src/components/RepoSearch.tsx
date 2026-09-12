@@ -77,7 +77,7 @@ export const RepoSearch = ({ onSearch, isLoading, currentRepo }: RepoSearchProps
             </div>
             <Button
               type="submit"
-              disabled={isLoading || !repo.trim()}
+              disabled={isLoading}
               className="gradient-primary hover:opacity-90 transition-opacity w-full sm:w-auto"
             >
               {isLoading ? "Loading..." : "Search"}
