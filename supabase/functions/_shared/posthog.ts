@@ -1,5 +1,3 @@
-export const POSTHOG_TRACES_ENDPOINT = `${POSTHOG_HOST}/i/v1/traces`;
-
 // ---------------------------------------------------------------------------
 // Distributed tracing (OTLP/HTTP JSON, alpha)
 // https://posthog.com/docs/distributed-tracing
@@ -240,6 +238,7 @@ async function flushSpans(
 }
 export const POSTHOG_API_KEY = 'phc_ABOAagCSNfMOUWin6A6Tda0WuhzWLFSXjSgSiq9KKBs';
 export const POSTHOG_HOST = 'https://us.i.posthog.com';
+export const POSTHOG_TRACES_ENDPOINT = `${POSTHOG_HOST}/i/v1/traces`;
 export const POSTHOG_LOGS_ENDPOINT = `${POSTHOG_HOST}/i/v1/logs`;
 
 /**
