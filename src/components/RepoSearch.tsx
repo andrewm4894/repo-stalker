@@ -114,6 +114,10 @@ export const RepoSearch = ({ onSearch, isLoading, currentRepo }: RepoSearchProps
                 placeholder="Filter by keywords..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
+                onKeyDown={(e) => {
+                  // Keywords already filter the loaded repo, so Enter must not flag the empty repo box.
+                  if (e.key === "Enter" && currentRepo && !repo.trim()) e.preventDefault();
+                }}
                 className="bg-secondary border-border terminal-text"
                 disabled={isLoading}
               />
